@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-graphql-depth-limiter",
+  "version": "1.0.0",
+  "description": "GraphQL Nesting Depth & Alias Cost Guard",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-graphql-depth-limiter": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-graphql-depth-limiter"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
